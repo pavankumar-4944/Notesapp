@@ -46,10 +46,10 @@ import {useNotes} from "./NotesContext"
         <Sidebar/>
         
             <div className="flex flex-col w-screen mt-7 ">
-                <div className="flex flex-col w-[450px] border-red-400 relative self-center">
+                <div className="flex flex-col w-[400px] border-red-400 relative self-center">
                 <input value={title} onChange={onTitlechange} className="border border-neutral-800 rounded-t-md focus:outline-none border-b-1 p-1" placeholder="Enter title"/>
 
-                 <textarea value={text} onChange={onTextchange} className="h-[100px] border border border-neutral-800 rounded-b-md focus:outline-none border-t-0 p-1" placeholder="Enter text"/>
+                 <textarea value={text} onChange={onTextchange} className="h-[150px] border border border-neutral-800 rounded-b-md focus:outline-none border-t-0 p-1" placeholder="Enter text"/>
               
                     <button disabled={title.length === 0} onClick={onAddbutton} className="cursor-pointer w-7 h-7 absolute bottom-0 right-0 border bg-indigo-800 text-slate-50 rounded-full">
                         <span class="material-icons">
